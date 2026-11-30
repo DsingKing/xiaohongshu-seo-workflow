@@ -1,0 +1,4 @@
+interface:
+  display_name: "小红书 SEO 工作流"
+  short_description: "串联小红书真实搜索联想、题材整理、热帖研究、选题卡与图文写稿"
+  default_prompt: "用 $xiaohongshu-seo-workflow 根据我的业务背景做一轮小红书 SEO，从联想词和题材到研究参考与审阅稿。"
